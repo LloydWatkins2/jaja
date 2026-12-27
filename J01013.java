@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Main {
+public class J01013 {
 
   static long[] f = new long[2000001];
 
