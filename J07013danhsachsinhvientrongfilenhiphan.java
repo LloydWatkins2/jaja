@@ -1,3 +1,5 @@
+package danhsachsinhvien1;
+
 import java.io.FileInputStream;
 import java.io.FileNotFoundException;
 import java.io.IOException;
@@ -27,7 +29,7 @@ public class J07013danhsachsinhvientrongfilenhiphan {
     @Override
     public String toString() {
       SimpleDateFormat f = new SimpleDateFormat("dd/MM/yyyy");
-      return masv + " " + ten + " " + lop + " " + f.format(dob) + " " + String.format("%.2f", gpa);
+      return masv + " " + ten + " " + lop + " " + dob + " " + String.format("%.2f", gpa);
     }
   }
 
